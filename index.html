@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>길건너 닭</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="game-wrapper">
+    <div class="hud">
+      <span class="score" id="scoreText">점수: 0</span>
+      <span class="title">길건너 친구들</span>
+      <span class="best" id="bestScoreHud">최고: 0</span>
+    </div>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas"></canvas>
+
+      <div class="overlay visible" id="startOverlay">
+        <h1>길건너 닭</h1>
+        <p class="subtext">자동차와 강물을 피해 최대한 멀리 점프해 보세요!<br /><strong>스페이스바를 눌러 시작</strong></p>
+        <button class="action-btn" id="startBtn" type="button">게임 시작</button>
+      </div>
+
+      <div class="overlay gameover" id="gameOverOverlay">
+        <h2>게임 오버</h2>
+        <p class="subtext" id="gameOverReason"></p>
+        <div class="score-card">
+          <span id="finalScoreText">최종 점수: <strong>0</strong></span>
+          <span id="bestScoreText">최고 기록: <strong>0</strong></span>
+        </div>
+        <button class="action-btn" id="restartBtn" type="button">다시 하기</button>
+      </div>
+    </div>
+
+    <div class="dpad" aria-label="방향 조작 버튼">
+      <button class="dpad-btn dpad-up" data-dir="up" type="button" aria-label="위로 이동">▲</button>
+      <button class="dpad-btn dpad-left" data-dir="left" type="button" aria-label="왼쪽으로 이동">◀</button>
+      <button class="dpad-btn dpad-down" data-dir="down" type="button" aria-label="아래로 이동">▼</button>
+      <button class="dpad-btn dpad-right" data-dir="right" type="button" aria-label="오른쪽으로 이동">▶</button>
+    </div>
+
+    <div class="guide">방향키, 화면 스와이프 또는 하단 버튼으로 이동</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
